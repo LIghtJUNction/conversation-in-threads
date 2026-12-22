@@ -1,0 +1,19 @@
+{
+  "name": "a-conversation-in-threads",
+  "private": true,
+  "type": "module",
+  "version": "2.0.0",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs && node tests/check.mjs && node tests/interaction.mjs",
+    "continuity": "node build.mjs && node tests/continuity.mjs",
+    "capture": "node build.mjs && node cinema/record.mjs",
+    "finish": "bash cinema/finish.sh"
+  },
+  "dependencies": {
+    "esbuild": "0.25.10",
+    "playwright-core": "1.55.0",
+    "three": "0.180.0"
+  },
+  "license": "MIT"
+}

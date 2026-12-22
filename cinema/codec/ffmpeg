@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Select a slower delivery preset for video-shell's final x264 invocation."""
+import os,sys
+a=sys.argv[1:]
+if 'libx264' in a and '-preset' in a and '-crf' in a:
+    a[a.index('-preset')+1]='medium'
+    if '-b:a' in a:
+        a[a.index('-b:a')+1]='256k'
+    ind=a.index('-threads',a.index('-crf'))
+    a[ind+1]='8'
+    a[ind:ind]=['-maxrate','24M','-bufsize','32M','-g','120','-metadata','title=A Conversation in Threads · 暗号']
+exe=os.environ['THREADS_FFMPEG']
+os.execv(exe,[exe,*a])

@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "duration": 56,
+    "fps": 60,
+    "audio": "required",
+    "codec": "h264",
+    "pixel_format": "yuv420p"
+  },
+  "shots": [
+    {
+      "id": "knock",
+      "start": 0,
+      "end": 7.7,
+      "purpose": "Establish a rhythm made of two knocks and three answers.",
+      "focal_subject": "The amber crossing, then a cold answering shudder.",
+      "camera_reason": "Back away until the two pulse sources are legible."
+    },
+    {
+      "id": "strain",
+      "start": 7.7,
+      "end": 12,
+      "purpose": "Turn curiosity into a painful tug.",
+      "focal_subject": "Ripples which become a taut bright line.",
+      "camera_reason": "Close in until neither body fits the frame."
+    },
+    {
+      "id": "break",
+      "start": 12,
+      "end": 17,
+      "purpose": "Give the hurt one beat without a response.",
+      "focal_subject": "The retreating ends and the air in between.",
+      "camera_reason": "Reverse the approach, then hold the empty space."
+    },
+    {
+      "id": "offer",
+      "start": 17,
+      "end": 24,
+      "purpose": "Let the injured body lead the next approach.",
+      "focal_subject": "A blue tip and an answering copper loop.",
+      "camera_reason": "Cross the axis in a low macro move."
+    },
+    {
+      "id": "exchange",
+      "start": 24,
+      "end": 32,
+      "purpose": "The gift of one thread turns into thousands.",
+      "focal_subject": "Tracing a new colour through each mass.",
+      "camera_reason": "Pull out to take in both shapes, then follow the shared band."
+    },
+    {
+      "id": "knot",
+      "start": 32,
+      "end": 43.5,
+      "purpose": "Hear the two voices synchronise without words.",
+      "focal_subject": "The vanishing separation, three lobes and a single hollow.",
+      "camera_reason": "Arc through the layered coil to its luminous face."
+    },
+    {
+      "id": "release",
+      "start": 43.5,
+      "end": 48.1,
+      "purpose": "Both let go voluntarily.",
+      "focal_subject": "The thin last ligature.",
+      "camera_reason": "Ease back on the original side of the pair."
+    },
+    {
+      "id": "inside",
+      "start": 48.1,
+      "end": 56,
+      "purpose": "Locate the three returning notes inside the first speaker.",
+      "focal_subject": "An amber pair and a blue triple travelling in the same body.",
+      "camera_reason": "Let the two silhouettes separate and hold on the left pulse."
+    }
+  ],
+  "events": [
+    {
+      "id": "strike0",
+      "at": 0.095,
+      "kind": "Left call 1"
+    },
+    {
+      "id": "strike1",
+      "at": 0.58,
+      "kind": "Left call 2"
+    },
+    {
+      "id": "strike2",
+      "at": 4.19,
+      "kind": "Right reply 1"
+    },
+    {
+      "id": "strike3",
+      "at": 4.56,
+      "kind": "Right reply 2"
+    },
+    {
+      "id": "strike4",
+      "at": 5.085,
+      "kind": "Right reply 3"
+    },
+    {
+      "id": "breakaway",
+      "at": 11.96,
+      "kind": "The cord releases"
+    },
+    {
+      "id": "lift",
+      "at": 18.76,
+      "kind": "The blue ends reach out first"
+    },
+    {
+      "id": "exchange",
+      "at": 26.64,
+      "kind": "Blue strands are visible in the copper coil"
+    },
+    {
+      "id": "union",
+      "at": 38.7,
+      "kind": "The crest opens"
+    },
+    {
+      "id": "free",
+      "at": 48.07,
+      "kind": "No link remains"
+    },
+    {
+      "id": "strike5",
+      "at": 49.16,
+      "kind": "Second left call 1"
+    },
+    {
+      "id": "strike6",
+      "at": 49.645,
+      "kind": "Second left call 2"
+    },
+    {
+      "id": "strike7",
+      "at": 51.87,
+      "kind": "Reply inside left 1"
+    },
+    {
+      "id": "strike8",
+      "at": 52.24,
+      "kind": "Reply inside left 2"
+    },
+    {
+      "id": "strike9",
+      "at": 52.765,
+      "kind": "Reply inside left 3"
+    }
+  ],
+  "sound_cues": [
+    {
+      "id": "tone0",
+      "event": "strike0",
+      "duration": 1.35
+    },
+    {
+      "id": "tone1",
+      "event": "strike1",
+      "duration": 1.35
+    },
+    {
+      "id": "tone2",
+      "event": "strike2",
+      "duration": 1.35
+    },
+    {
+      "id": "tone3",
+      "event": "strike3",
+      "duration": 1.35
+    },
+    {
+      "id": "tone4",
+      "event": "strike4",
+      "duration": 1.35
+    },
+    {
+      "id": "tone5",
+      "event": "strike5",
+      "duration": 1.35
+    },
+    {
+      "id": "tone6",
+      "event": "strike6",
+      "duration": 1.35
+    },
+    {
+      "id": "tone7",
+      "event": "strike7",
+      "duration": 1.35
+    },
+    {
+      "id": "tone8",
+      "event": "strike8",
+      "duration": 1.35
+    },
+    {
+      "id": "tone9",
+      "event": "strike9",
+      "duration": 1.35
+    }
+  ],
+  "text": [
+    {
+      "id": "thread0",
+      "text": "我敲了两下",
+      "enter": 1.75,
+      "readable_from": 2.58,
+      "readable_until": 4.5,
+      "exit": 5.04,
+      "min_hold": 1.52,
+      "bounds": {
+        "x": 519,
+        "y": 673,
+        "width": 564,
+        "height": 199
+      }
+    },
+    {
+      "id": "thread1",
+      "text": "黑暗回了三下",
+      "enter": 4.48,
+      "readable_from": 5.31,
+      "readable_until": 7.37,
+      "exit": 7.91,
+      "min_hold": 1.52,
+      "bounds": {
+        "x": 900,
+        "y": 113,
+        "width": 635,
+        "height": 190
+      }
+    },
+    {
+      "id": "thread2",
+      "text": "我怕它走",
+      "overlap_group": "one-sentence",
+      "enter": 7.69,
+      "readable_from": 8.52,
+      "readable_until": 10.8,
+      "exit": 11.34,
+      "min_hold": 1.25,
+      "bounds": {
+        "x": 190,
+        "y": 643,
+        "width": 422,
+        "height": 190
+      }
+    },
+    {
+      "id": "thread3",
+      "text": "把线拉得太紧",
+      "overlap_group": "one-sentence",
+      "enter": 9.04,
+      "readable_from": 9.87,
+      "readable_until": 11.49,
+      "exit": 12.03,
+      "min_hold": 1.52,
+      "bounds": {
+        "x": 356,
+        "y": 825,
+        "width": 605,
+        "height": 198
+      }
+    },
+    {
+      "id": "thread4",
+      "text": "疼",
+      "enter": 11.83,
+      "readable_from": 12.66,
+      "readable_until": 14.46,
+      "exit": 15,
+      "min_hold": 1.25,
+      "bounds": {
+        "x": 868,
+        "y": 276,
+        "width": 469,
+        "height": 428
+      }
+    },
+    {
+      "id": "thread5",
+      "text": "对不起",
+      "enter": 14.26,
+      "readable_from": 15.09,
+      "readable_until": 17.03,
+      "exit": 17.57,
+      "min_hold": 1.25,
+      "bounds": {
+        "x": 569,
+        "y": 345,
+        "width": 202,
+        "height": 421
+      }
+    },
+    {
+      "id": "thread6",
+      "text": "别走",
+      "enter": 16.72,
+      "readable_from": 17.55,
+      "readable_until": 19.51,
+      "exit": 20.05,
+      "min_hold": 1.25,
+      "bounds": {
+        "x": 805,
+        "y": 191,
+        "width": 413,
+        "height": 276
+      }
+    },
+    {
+      "id": "thread7",
+      "text": "分你一根",
+      "enter": 19.74,
+      "readable_from": 20.57,
+      "readable_until": 22.65,
+      "exit": 23.19,
+      "min_hold": 1.25,
+      "bounds": {
+        "x": 349,
+        "y": 73,
+        "width": 497,
+        "height": 204
+      }
+    },
+    {
+      "id": "thread8",
+      "text": "我的也给你",
+      "enter": 24.36,
+      "readable_from": 25.19,
+      "readable_until": 27.39,
+      "exit": 27.93,
+      "min_hold": 1.52,
+      "bounds": {
+        "x": 259,
+        "y": 803,
+        "width": 576,
+        "height": 196
+      }
+    },
+    {
+      "id": "thread9",
+      "text": "松手试试",
+      "enter": 44.33,
+      "readable_from": 45.16,
+      "readable_until": 47.44,
+      "exit": 47.98,
+      "min_hold": 1.25,
+      "bounds": {
+        "x": 455,
+        "y": 73,
+        "width": 476,
+        "height": 195
+      }
+    },
+    {
+      "id": "thread10",
+      "text": "我又敲了两下",
+      "enter": 48.15,
+      "readable_from": 48.98,
+      "readable_until": 50.79,
+      "exit": 51.33,
+      "min_hold": 1.52,
+      "bounds": {
+        "x": 397,
+        "y": 774,
+        "width": 635,
+        "height": 190
+      }
+    },
+    {
+      "id": "thread11",
+      "text": "那三下",
+      "enter": 51.32,
+      "readable_from": 52.15,
+      "readable_until": 55.03,
+      "exit": 55.57,
+      "min_hold": 1.25,
+      "bounds": {
+        "x": 664,
+        "y": 264,
+        "width": 420,
+        "height": 213
+      }
+    },
+    {
+      "id": "thread12",
+      "text": "响在我胸口",
+      "enter": 52.68,
+      "readable_from": 53.51,
+      "readable_until": 55.42,
+      "exit": 55.96,
+      "min_hold": 1.52,
+      "bounds": {
+        "x": 693,
+        "y": 499,
+        "width": 557,
+        "height": 197
+      }
+    }
+  ]
+}
